@@ -112,7 +112,7 @@ def concrete_page(state: State) -> Page:
         "Price per cubic yard:",
         TextBox("concrete_price", 150.0, "number"),
         Button("Calculate and Save Concrete", "save_concrete"),
-        Link("Return Home", "home_page")
+        Link("Select Another Calculator", "home_page")
     ])
 
 
@@ -157,7 +157,7 @@ def save_concrete(state: State, length: float, width: float,
         + " cubic yards",
         "Estimated cost: $" + str(round(total_cost, 2)),
         Button("View Project Summary", "summary_page"),
-        Link("Return Home", "home_page")
+        Link("Select Another Calculator", "home_page")
     ])
 
 
@@ -189,7 +189,7 @@ def wood_page(state: State) -> Page:
         "Price per piece of lumber:",
         TextBox("lumber_price", 5.0, "number"),
         Button("Calculate and Save Wood", "save_wood"),
-        Link("Return Home", "home_page")
+        Link("Select Another Calculator", "home_page")
     ])
 
 
@@ -241,7 +241,7 @@ def save_wood(state: State, building_length: float,
         "Estimated number of studs: " + str(estimated_studs),
         "Estimated cost: $" + str(round(total_cost, 2)),
         Button("View Project Summary", "summary_page"),
-        Link("Return Home", "home_page")
+        Link("Select Another Calculator", "home_page")
     ])
 
 
@@ -262,7 +262,7 @@ def workers_page(state: State) -> Page:
         "Hourly pay per worker:",
         TextBox("hourly_pay", 20.0, "number"),
         Button("Calculate and Save Labor", "save_workers"),
-        Link("Return Home", "home_page")
+        Link("Select Another Calculator", "home_page")
     ])
 
 
@@ -314,7 +314,7 @@ def save_workers(state: State, worker_count: int,
         "Total labor hours: " + str(total_labor_hours),
         "Estimated labor cost: $" + str(round(total_cost, 2)),
         Button("View Project Summary", "summary_page"),
-        Link("Return Home", "home_page")
+        Link("Select Another Calculator", "home_page")
     ])
 
 
